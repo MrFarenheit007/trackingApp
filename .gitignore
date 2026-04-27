@@ -39,5 +39,8 @@ yarn-error.*
 app-example
 
 # generated native folders
-/ios
-/android
+android/.gradle
+ios/Pods
+android/app/build
+.DS_Store
+build/

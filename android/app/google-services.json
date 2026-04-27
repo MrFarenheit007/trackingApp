@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "126562587672",
+    "project_id": "trackingapp-48d9e",
+    "storage_bucket": "trackingapp-48d9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126562587672:android:e27958448812e8be825f6d",
+        "android_client_info": {
+          "package_name": "com.rioblazer.trackingApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE6taZAMfbc0Mk4y4EOvNrd5C6Z1qTOpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
